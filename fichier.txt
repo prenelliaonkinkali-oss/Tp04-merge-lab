@@ -1,0 +1,3 @@
+Ligne 1 : présentation du projet
+Ligne 2 : fonctionnement de Git
+Ligne 3 : gestion des branches
