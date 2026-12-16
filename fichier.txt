@@ -1,4 +1,4 @@
-Ligne 1 : version de la branche main
+Ligne 1 : version de la branche feature-c-test
 Ligne 2 : fonctionnement de Git
 Ligne 3 : gestion des branches
 Ligne 4 : ajout de la fonctionnalité A
